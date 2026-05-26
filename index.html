@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcos Felipe | Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container header-interno">
+      <div class="brand">
+        <div class="avatar-mini">
+            <img src="img/foto.png" alt="Avatar do Marcos Felipe" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="avatar-fallback" style="display:none;">MF</div>
+        </div>
+        <div>
+          <h1 class="titulo">Marcos Felipe</h1>
+          <p class="subtitulo">Ciência da Computação • Dev Web (HTML/CSS/JS + Python)</p>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <a href="chatbot/chatbot.html" target="_blank" rel="noopener noreferrer">Chatbot</a>
+        <button id="toggleTheme" class="btn-ghost" type="button" aria-label="Alternar tema">
+          🌙
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="secao reveal">
+      <div class="container hero">
+        <div class="hero-texto">
+          <h2>Olá! Eu sou o Marcos 👋</h2>
+          <p>
+            Estudante de Ciência da Computação. Curto criar projetos práticos, focando em
+            interfaces bonitas e sistemas funcionais usando <strong>HTML, CSS, JavaScript</strong> e
+            <strong>Python (Flask)</strong>.
+          </p>
+
+          <div class="hero-botoes">
+            <a class="btn" href="img\Marcos Felipe Barbosa Silva –.pdf" target="_blank" rel="noopener">Baixar Currículo</a>
+            <a class="btn-ghost" href="#projetos">Ver projetos</a>
+          </div>
+
+          <div class="links">
+            <a href="https://github.com/marcomf20" target="_blank" rel="noopener">GitHub</a>
+            <span>•</span>
+            <a href="mailto:marcosmfbs@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <div class="hero-foto">
+          <img src="img/foto.png" alt="Marcos Felipe" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="foto-fallback" style="display:none;">MF</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="secao reveal">
+      <div class="container">
+        <h2>Tecnologias</h2>
+        <div class="chips">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Python</span>
+          <span class="chip">Flask</span>
+          <span class="chip">SQLite</span>
+          <span class="chip">Git/GitHub</span>
+          <span class="chip">React</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao reveal">
+      <div class="container">
+        <div class="secao-topo">
+          <h2>Projetos</h2>
+          <p class="muted">Passe o mouse (ou toque no celular) para ver mais.</p>
+        </div>
+
+        <div class="grid-projetos">
+
+          <article class="card">
+            <a class="thumb" href="https://github.com/marcomf20/cadastro_login" target="_blank" rel="noopener">
+              <img src="img/login_cadastro.png" alt="Preview do projeto Login/Cadastro"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <div class="thumb-fallback" style="display:none;">Login/Cadastro</div>
+            </a>
+            <div class="card-body">
+              <h3>Sistema de Login</h3>
+              <p>Flask + SQLite com cadastro e confirmação por e-mail.</p>
+              <div class="tags">
+                <span>Flask</span><span>SQLite</span><span>HTML/CSS</span>
+              </div>
+              <div class="acoes">
+                <a class="link" href="https://github.com/marcomf20/cadastro_login" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="thumb" href="https://github.com/marcomf20/Jogo_da_forca" target="_blank" rel="noopener">
+              <img src="img/jogo_forca.png" alt="Preview do Jogo da Forca"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <div class="thumb-fallback" style="display:none;">Jogo da Forca</div>
+            </a>
+            <div class="card-body">
+              <h3>Jogo da Forca</h3>
+              <p>Jogo em Python para adivinhar a palavra secreta.</p>
+              <div class="tags">
+                <span>Python</span><span>Lógica</span>
+              </div>
+              <div class="acoes">
+                <a class="link" href="https://github.com/marcomf20/Jogo_da_forca" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="img/carla_doces.png" alt="Preview do site Carla Doces"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <div class="thumb-fallback" style="display:none;">Carla Doces</div>
+            </div>
+            <div class="card-body">
+              <h3>Site Carla Doces</h3>
+              <p>Site responsivo para divulgação e apresentação de produtos.</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Design</span><span>Responsivo</span><span>React</span>
+                </span>
+              </div>
+              <div class="acoes">
+                <a class="link" href="https://carladoces.com.br/#inicio" target="_blank" rel="noopener">Visitar Site</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao reveal">
+      <div class="container contato">
+        <h2>Contato</h2>
+        <p>Vamos conversar? Me chama:</p>
+
+        <div class="contato-cards">
+          <a class="contato-card" href="mailto:marcosmfbs@gmail.com">
+            <strong>Email</strong>
+            <span>marcosmfbs@gmail.com</span>
+          </a>
+
+          <a class="contato-card" href="https://github.com/marcomf20" target="_blank" rel="noopener">
+            <strong>GitHub</strong>
+            <span>@marcomf20</span>
+          </a>
+
+          <a class="contato-card" href="https://www.linkedin.com/in/marcos-felipe-730480241/" target="_blank" rel="noopener">
+            <strong>LinkedIn</strong>
+            <span> Marcos Felipe</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>© <span id="ano"></span> Marcos Felipe • Portfólio</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

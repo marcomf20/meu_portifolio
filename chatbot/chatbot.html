@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcos AI - Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+  <nav class="menu">
+        <button id="toggleTheme" class="btn-ghost" type="button" aria-label="Alternar tema">
+          🌙
+        </button>
+      </nav>
+  <main class="wrap">
+    <header class="top">
+      <div class="avatar">MF</div>
+      <div class="title">
+        <h1>Marcos AI</h1>
+        <p>Assistente do portfólio • responde sobre projetos e contato</p>
+      </div>
+    </header>
+
+    <section id="chat" class="chat"></section>
+
+    <form id="form" class="bar" autocomplete="off">
+      <input id="input" type="text" placeholder="Pergunte: 'Quais projetos você fez?'" />
+      <button type="submit">Enviar</button>
+    </form>
+
+    <footer class="hint">
+      Dicas: <span>sobre</span> • <span>projetos</span> • <span>skills</span> • <span>contato</span> • <span>links</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
